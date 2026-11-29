@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://shamsetdean.github.io/humiAn/"><img src="https://img.shields.io/badge/Lire-Hum%7Bi%7DAn-2c5cc5?style=flat-square" alt="Lire Hum{i}An" /></a>
-  <img src="https://img.shields.io/badge/Articles-60%2B-0f1c2e?style=flat-square" alt="Plus de 60 articles" />
+  <img src="https://img.shields.io/badge/Articles-55%2B-0f1c2e?style=flat-square" alt="Plus de 55 articles" />
   <img src="https://img.shields.io/badge/PWA-installable-0f1c2e?style=flat-square" alt="PWA" />
   <img src="https://img.shields.io/badge/Cookies_de_tra%C3%A7age-aucun-b7791f?style=flat-square" alt="Aucun cookie de traçage" />
 </p>
@@ -15,7 +15,7 @@
 
 ## Présentation
 
-Hum{i}An est une publication numérique indépendante lancée en mars 2026. Elle explore, explique et questionne le numérique et l'intelligence artificielle, et ce qu'ils changent dans nos vies. Plus de 60 articles sont déjà en ligne.
+Hum{i}An est une publication numérique indépendante lancée en mars 2026. Elle explore, explique et questionne le numérique et l'intelligence artificielle, et ce qu'ils changent dans nos vies. Plus de 55 articles sont déjà en ligne.
 
 ## Rubriques
 
