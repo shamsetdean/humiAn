@@ -3051,10 +3051,10 @@ function readTime(text){ if(!text)return ''; if(Array.isArray(text)) text=text.m
 /* ── ARTICLES ── */
 async function loadArticles(){
   const grid=$('articles-grid');
-  const BASE='https://raw.githubusercontent.com/shamsetdean/humiAn/main/';
+  const BASE='/humiAn/';
   try{
     // 1 seule requête pour toutes les métadonnées
-    const r=await fetch(BASE+'articles/articles-meta.json?cb='+Date.now());
+    const r=await fetch(BASE+'articles/articles-meta.json',{cache:'no-cache'});
     if(!r.ok){ grid.innerHTML='<div class="empty-state"><strong>Erreur de chargement</strong>HTTP '+r.status+'</div>'; return; }
     const meta=await r.json();
     if(!Array.isArray(meta)||meta.length===0){ renderArticles([]); return; }
@@ -3096,12 +3096,12 @@ async function loadArticles(){
 
 // Chargement du contenu complet à la demande (au clic)
 async function loadArticleContent(idx){
-  const BASE='https://raw.githubusercontent.com/shamsetdean/humiAn/main/';
+  const BASE='/humiAn/';
   const a=allArticles[idx];
   if(!a) return null;
   if(a._loaded) return a;
   try{
-    const r=await fetch(BASE+'articles/'+a._file+'?cb='+Date.now());
+    const r=await fetch(BASE+'articles/'+a._file,{cache:'no-cache'});
     if(!r.ok) return a;
     const full=await r.json();
     allArticles[idx]={...a,...full,_loaded:true};
